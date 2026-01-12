@@ -161,4 +161,4 @@ gameover:
     printf("\n💀 GAME OVER 💀\n");
     printf("⭐ Final Score: %d\n", score);
     return 0;
-}
+}  
